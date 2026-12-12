@@ -4,6 +4,6 @@
     ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "c:\\Users\\0_Gabrielzin\\OneDrive\\Desktop\\vs-code_Estudos\\lib\\mysql-connector-j-26.10.0.jar"
+        "lib/**/*.jar"
     ]
 }
