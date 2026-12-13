@@ -1,6 +1,7 @@
 package application;
 
 
+import java.util.Date;
 import java.util.List;
 
 import entities.Department;
@@ -27,5 +28,11 @@ public class Program {
         for (Seller iterable_element : list) {
             System.out.println(iterable_element);
         }
+        System.out.println("==== Insert ====");
+        Seller newSeller = new Seller(null, "Greg", "Greg@gmail.com", new Date(), 4000.00, department);
+        sellerDao.insert(newSeller);
+        System.out.println("Inserted! new id = "+ newSeller.getId());
+        
+            
+        }
     }
-}
