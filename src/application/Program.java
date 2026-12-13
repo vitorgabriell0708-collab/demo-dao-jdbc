@@ -22,5 +22,10 @@ public class Program {
         for (Seller seller2 : list) {
             System.out.println(seller2);
         }
+        System.out.println("==== find all ====");
+        list = sellerDao.findAll();
+        for (Seller iterable_element : list) {
+            System.out.println(iterable_element);
+        }
     }
 }
